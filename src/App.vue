@@ -38,20 +38,37 @@
 
     <!-- 主要應用程式內容 -->
     <Transition name="fade">
-      <Layout v-if="!isLoading && !initError">
-        <router-view />
-      </Layout>
+      <router-view v-if="!isLoading && !initError" />
     </Transition>
   </div>
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted } from 'vue'
+import { ref, onMounted, watch } from 'vue'
+import { useDark } from '@vueuse/core'
 import { initializeDatabase } from '@/db/client'
-import Layout from '@/components/Layout.vue'
 
 const isLoading = ref(true)
 const initError = ref<string | null>(null)
+
+// Dark Mode 支援
+const isDark = useDark({
+  selector: 'html',
+  attribute: 'class',
+  valueDark: 'dark',
+  valueLight: '',
+  storageKey: 'cams-theme',
+  initialValue: 'light',
+})
+
+// 監聽 dark mode 變化並更新 HTML class
+watch(isDark, (dark) => {
+  if (dark) {
+    document.documentElement.classList.add('dark')
+  } else {
+    document.documentElement.classList.remove('dark')
+  }
+}, { immediate: true })
 
 async function initialize() {
   try {

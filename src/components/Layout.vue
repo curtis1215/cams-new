@@ -1,48 +1,31 @@
-<template>
-  <div class="min-h-screen bg-background">
-    <!-- 頂部導航列 -->
-    <header class="border-b">
-      <div class="container mx-auto px-4 py-4">
-        <nav class="flex items-center justify-between">
-          <div class="flex items-center space-x-6">
-            <h1 class="text-xl font-bold">
-              CAMS 監控系統
-            </h1>
-            <div class="flex space-x-4">
-              <router-link
-                to="/"
-                class="text-sm font-medium transition-colors hover:text-primary"
-                :class="{ 'text-primary': $route.path === '/' }"
-              >
-                監控儀表板
-              </router-link>
-              <router-link
-                to="/orders"
-                class="text-sm font-medium transition-colors hover:text-primary"
-                :class="{ 'text-primary': $route.path === '/orders' }"
-              >
-                訂單管理
-              </router-link>
-              <router-link
-                to="/users"
-                class="text-sm font-medium transition-colors hover:text-primary"
-                :class="{ 'text-primary': $route.path === '/users' }"
-              >
-                使用者管理
-              </router-link>
-            </div>
-          </div>
-        </nav>
-      </div>
-    </header>
+<script setup lang="ts">
+import { ref } from 'vue'
+import AppHeader from './layout/AppHeader.vue'
+import AppSidebar from './layout/AppSidebar.vue'
 
-    <!-- 主要內容區 -->
-    <main class="container mx-auto px-4 py-6">
-      <slot />
-    </main>
+const sidebarCollapsed = ref(false)
+
+const toggleSidebar = () => {
+  sidebarCollapsed.value = !sidebarCollapsed.value
+}
+</script>
+
+<template>
+  <div class="flex h-screen overflow-hidden bg-background">
+    <!-- 側邊欄 -->
+    <AppSidebar :collapsed="sidebarCollapsed" @toggle="toggleSidebar" />
+
+    <!-- 主要內容區域 -->
+    <div class="flex flex-1 flex-col overflow-hidden">
+      <!-- 頁面頭部 -->
+      <AppHeader @toggle-sidebar="toggleSidebar" />
+
+      <!-- 主要內容 -->
+      <main class="flex-1 overflow-y-auto overflow-x-hidden bg-muted/20 p-6">
+        <div class="mx-auto max-w-7xl">
+          <router-view />
+        </div>
+      </main>
+    </div>
   </div>
 </template>
-
-<script setup lang="ts">
-// Layout 元件 - 提供全域佈局和導航
-</script>
