@@ -1,6 +1,6 @@
 {
   "name": "cams-new",
-  "version": "0.9.0",
+  "version": "1.0.0",
   "type": "module",
   "description": "CAMS 重構專案 - Vue 3 前端示範站",
   "scripts": {
