@@ -1,0 +1,64 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "username": "admin",
+      "name": "系統管理員",
+      "email": "admin@cams.example.com",
+      "role": "admin",
+      "status": "enabled",
+      "lastLoginTime": "2025-11-04T10:30:00Z",
+      "createTime": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "username": "operator1",
+      "name": "營運人員一",
+      "email": "operator1@cams.example.com",
+      "role": "operator",
+      "status": "enabled",
+      "lastLoginTime": "2025-11-04T09:15:00Z",
+      "createTime": "2024-02-01T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "username": "finance1",
+      "name": "財務人員",
+      "email": "finance@cams.example.com",
+      "role": "finance",
+      "status": "enabled",
+      "lastLoginTime": "2025-11-03T16:45:00Z",
+      "createTime": "2024-03-01T00:00:00Z"
+    },
+    {
+      "id": 4,
+      "username": "viewer1",
+      "name": "觀察者",
+      "email": "viewer@cams.example.com",
+      "role": "viewer",
+      "status": "enabled",
+      "lastLoginTime": "2025-11-04T08:00:00Z",
+      "createTime": "2024-04-01T00:00:00Z"
+    },
+    {
+      "id": 5,
+      "username": "support1",
+      "name": "客服人員",
+      "email": "support@cams.example.com",
+      "role": "support",
+      "status": "enabled",
+      "lastLoginTime": "2025-11-02T14:30:00Z",
+      "createTime": "2024-05-01T00:00:00Z"
+    },
+    {
+      "id": 6,
+      "username": "operator2",
+      "name": "營運人員二",
+      "email": "operator2@cams.example.com",
+      "role": "operator",
+      "status": "disabled",
+      "lastLoginTime": "2025-10-15T10:00:00Z",
+      "createTime": "2024-06-01T00:00:00Z"
+    }
+  ]
+}

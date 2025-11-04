@@ -1,0 +1,229 @@
+{
+  "heightAlertData": [
+    {
+      "id": 1,
+      "chain": "ETH",
+      "serviceHeight": "18500000",
+      "nodeHeight": "18499950",
+      "chainHeight": "18500000",
+      "alertReason": "節點高度落後 50 個區塊",
+      "severity": "high",
+      "duration": 15
+    },
+    {
+      "id": 2,
+      "chain": "BSC",
+      "serviceHeight": "32000000",
+      "nodeHeight": "31999980",
+      "chainHeight": "32000000",
+      "alertReason": "節點高度落後 20 個區塊",
+      "severity": "medium",
+      "duration": 8
+    },
+    {
+      "id": 3,
+      "chain": "TRON",
+      "serviceHeight": "55000000",
+      "nodeHeight": "54999995",
+      "chainHeight": "55000000",
+      "alertReason": "節點高度落後 5 個區塊",
+      "severity": "low",
+      "duration": 3
+    },
+    {
+      "id": 4,
+      "chain": "POLYGON",
+      "serviceHeight": "49000000",
+      "nodeHeight": "48999900",
+      "chainHeight": "49000000",
+      "alertReason": "節點高度落後 100 個區塊",
+      "severity": "high",
+      "duration": 25
+    },
+    {
+      "id": 5,
+      "chain": "ARBITRUM",
+      "serviceHeight": "140000000",
+      "nodeHeight": "139999990",
+      "chainHeight": "140000000",
+      "alertReason": "節點高度落後 10 個區塊",
+      "severity": "medium",
+      "duration": 5
+    }
+  ],
+  "withdrawAlertData": [
+    {
+      "id": 1,
+      "merchant": "Merchant_A",
+      "orderId": "W2025110401",
+      "chain": "ETH",
+      "coin": "USDT",
+      "createTime": "2025-11-04T08:00:00Z",
+      "alertReason": "提現逾時超過 30 分鐘",
+      "status": "processing",
+      "duration": 35
+    },
+    {
+      "id": 2,
+      "merchant": "Merchant_B",
+      "orderId": "W2025110402",
+      "chain": "BSC",
+      "coin": "USDC",
+      "createTime": "2025-11-04T09:00:00Z",
+      "alertReason": "提現逾時超過 1 小時",
+      "status": "waiting",
+      "duration": 65
+    },
+    {
+      "id": 3,
+      "merchant": "Merchant_C",
+      "orderId": "W2025110403",
+      "chain": "TRON",
+      "coin": "USDT",
+      "createTime": "2025-11-04T07:30:00Z",
+      "alertReason": "提現逾時超過 2 小時",
+      "status": "retrying",
+      "duration": 125
+    }
+  ],
+  "largeAmountData": [
+    {
+      "id": 1,
+      "merchant": "Merchant_A",
+      "orderId": "L2025110401",
+      "chain": "ETH",
+      "coin": "USDT",
+      "amount": "50000.0",
+      "usdtValue": "50000.0",
+      "userId": "user_123",
+      "duration": 10
+    },
+    {
+      "id": 2,
+      "merchant": "Merchant_B",
+      "orderId": "L2025110402",
+      "chain": "BSC",
+      "coin": "BUSD",
+      "amount": "100000.0",
+      "usdtValue": "100000.0",
+      "userId": "user_456",
+      "duration": 5
+    },
+    {
+      "id": 3,
+      "merchant": "Merchant_D",
+      "orderId": "L2025110403",
+      "chain": "POLYGON",
+      "coin": "USDC",
+      "amount": "75000.0",
+      "usdtValue": "75000.0",
+      "userId": "user_789",
+      "duration": 15
+    }
+  ],
+  "walletBalanceData": [
+    {
+      "id": 1,
+      "merchant": "Merchant_A",
+      "walletId": "hot_wallet_001",
+      "walletType": "熱錢包",
+      "currentBalance": "50000.0",
+      "storageLimit": "100000.0",
+      "remainingLevel": 50,
+      "duration": 20
+    },
+    {
+      "id": 2,
+      "merchant": "Merchant_B",
+      "walletId": "cold_wallet_001",
+      "walletType": "冷錢包",
+      "currentBalance": "800000.0",
+      "storageLimit": "1000000.0",
+      "remainingLevel": 80,
+      "duration": 30
+    },
+    {
+      "id": 3,
+      "merchant": "Merchant_C",
+      "walletId": "hot_wallet_002",
+      "walletType": "熱錢包",
+      "currentBalance": "10000.0",
+      "storageLimit": "100000.0",
+      "remainingLevel": 10,
+      "duration": 45
+    }
+  ],
+  "walletAbnormalData": [
+    {
+      "id": 1,
+      "walletId": "hot_wallet_003",
+      "walletType": "熱錢包",
+      "chain": "ETH",
+      "coin": "USDT",
+      "reason": "轉帳失敗次數過多",
+      "time": "2025-11-04T10:00:00Z",
+      "duration": 30
+    },
+    {
+      "id": 2,
+      "walletId": "cold_wallet_002",
+      "walletType": "冷錢包",
+      "chain": "BSC",
+      "coin": "BUSD",
+      "reason": "確認延遲超過 1 小時",
+      "time": "2025-11-04T09:00:00Z",
+      "duration": 75
+    }
+  ],
+  "riskAddressData": [
+    {
+      "id": 1,
+      "merchant": "Merchant_A",
+      "chain": "ETH",
+      "coin": "USDT",
+      "fromAddress": "0x1111111111111111111111111111111111111111",
+      "toAddress": "0x2222222222222222222222222222222222222222",
+      "userId": "user_999",
+      "duration": 10
+    },
+    {
+      "id": 2,
+      "merchant": "Merchant_B",
+      "chain": "TRON",
+      "coin": "USDT",
+      "fromAddress": "TXyz1234567890abcdefghijklmnopqrst",
+      "toAddress": "TUvw9876543210zyxwvutsrqponmlkjih",
+      "userId": "user_888",
+      "duration": 15
+    }
+  ],
+  "unconfirmedTransferData": [
+    {
+      "transferId": "UT2025110401",
+      "walletId": "hot_wallet_004",
+      "chain": "ETH",
+      "coin": "USDT",
+      "transferAmount": "5000.0",
+      "time": "2025-11-04T10:30:00Z",
+      "duration": 25
+    },
+    {
+      "transferId": "UT2025110402",
+      "walletId": "hot_wallet_005",
+      "chain": "BSC",
+      "coin": "USDC",
+      "transferAmount": "3000.0",
+      "time": "2025-11-04T10:15:00Z",
+      "duration": 40
+    },
+    {
+      "transferId": "UT2025110403",
+      "walletId": "cold_wallet_003",
+      "chain": "POLYGON",
+      "coin": "USDT",
+      "transferAmount": "10000.0",
+      "time": "2025-11-04T09:45:00Z",
+      "duration": 70
+    }
+  ]
+}

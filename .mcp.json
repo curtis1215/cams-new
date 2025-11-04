@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "chromium-arm64": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/tmp/mcp-chromium-arm64/index.js"
+      ],
+      "env": {
+        "CHROMIUM_PATH": "/snap/bin/chromium"
+      }
+    }
+  }
+}
